@@ -1,4 +1,4 @@
-# AI Debugging Assistant – Phase 0
+# AI Debugging Assistant – Phase 1
 
 Basic scaffold with FastAPI.
 
